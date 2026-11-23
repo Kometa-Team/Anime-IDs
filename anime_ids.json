@@ -75152,7 +75152,9 @@
     "anilist_id": 129540
   },
   "16176": {
-    "tvdb_epoffset": 0,
+    "tvdb_id": 331753,
+    "tvdb_season": 0,
+    "tvdb_epoffset": 25,
     "imdb_id": "tt22868844",
     "mal_id": 48585,
     "anilist_id": 131680
