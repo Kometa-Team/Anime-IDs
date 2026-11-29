@@ -59179,9 +59179,6 @@
   "12939": {
     "tvdb_epoffset": 0
   },
-  "12940": {
-    "tvdb_epoffset": 0
-  },
   "12942": {
     "tvdb_id": 316842,
     "tvdb_season": 1,
@@ -75326,9 +75323,6 @@
     "mal_id": 48727,
     "anilist_id": 132283
   },
-  "16247": {
-    "tvdb_epoffset": 0
-  },
   "16248": {
     "tvdb_epoffset": 0
   },
@@ -79300,9 +79294,6 @@
     "tvdb_epoffset": 0,
     "mal_id": 50762,
     "anilist_id": 143612
-  },
-  "17130": {
-    "tvdb_epoffset": 0
   },
   "17131": {
     "tvdb_id": 414562,
@@ -83730,9 +83721,6 @@
     "mal_id": 55237,
     "anilist_id": 164551
   },
-  "18025": {
-    "tvdb_epoffset": 0
-  },
   "18026": {
     "tvdb_id": 434704,
     "tvdb_season": 1,
@@ -84833,11 +84821,6 @@
     "mal_id": 56894,
     "anilist_id": 170083
   },
-  "18239": {
-    "tvdb_id": 75941,
-    "tvdb_season": 0,
-    "tvdb_epoffset": 0
-  },
   "18240": {
     "tvdb_epoffset": 0
   },
@@ -85231,9 +85214,6 @@
     "tvdb_epoffset": 0,
     "mal_id": 57517,
     "anilist_id": 171400
-  },
-  "18316": {
-    "tvdb_epoffset": 0
   },
   "18317": {
     "tvdb_id": 443377,
@@ -85806,9 +85786,6 @@
     "tvdb_epoffset": 0,
     "mal_id": 47231,
     "anilist_id": 108576
-  },
-  "18429": {
-    "tvdb_epoffset": 0
   },
   "18430": {
     "tvdb_epoffset": 0
@@ -93845,9 +93822,6 @@
   "20068": {
     "tvdb_epoffset": 0
   },
-  "20069": {
-    "tvdb_epoffset": 0
-  },
   "20070": {
     "tvdb_epoffset": 0
   },
@@ -95414,6 +95388,391 @@
     "tvdb_epoffset": 0
   },
   "20465": {
+    "tvdb_epoffset": 0
+  },
+  "20466": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65180,
+    "anilist_id": 218216
+  },
+  "20467": {
+    "tvdb_epoffset": 0
+  },
+  "20468": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65188,
+    "anilist_id": 218315
+  },
+  "20469": {
+    "tvdb_epoffset": 0
+  },
+  "20470": {
+    "tvdb_epoffset": 0
+  },
+  "20471": {
+    "tvdb_epoffset": 0
+  },
+  "20472": {
+    "tvdb_epoffset": 0
+  },
+  "20473": {
+    "tvdb_epoffset": 0
+  },
+  "20474": {
+    "tvdb_epoffset": 0
+  },
+  "20475": {
+    "tvdb_epoffset": 0
+  },
+  "20476": {
+    "tvdb_epoffset": 0
+  },
+  "20477": {
+    "tvdb_epoffset": 0
+  },
+  "20478": {
+    "tvdb_epoffset": 0
+  },
+  "20479": {
+    "tvdb_epoffset": 0
+  },
+  "20480": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65205,
+    "anilist_id": 218439
+  },
+  "20481": {
+    "tvdb_epoffset": 0
+  },
+  "20482": {
+    "tvdb_epoffset": 0
+  },
+  "20483": {
+    "tvdb_epoffset": 0
+  },
+  "20484": {
+    "tvdb_epoffset": 0
+  },
+  "20485": {
+    "tvdb_epoffset": 0
+  },
+  "20486": {
+    "tvdb_epoffset": 0
+  },
+  "20487": {
+    "tvdb_epoffset": 0
+  },
+  "20488": {
+    "tvdb_epoffset": 0
+  },
+  "20489": {
+    "tvdb_epoffset": 0
+  },
+  "20490": {
+    "tvdb_epoffset": 0
+  },
+  "20491": {
+    "tvdb_epoffset": 0
+  },
+  "20492": {
+    "tvdb_epoffset": 0
+  },
+  "20493": {
+    "tvdb_epoffset": 0
+  },
+  "20494": {
+    "tvdb_epoffset": 0
+  },
+  "20495": {
+    "tvdb_epoffset": 0,
+    "anilist_id": 218530
+  },
+  "20496": {
+    "tvdb_epoffset": 0
+  },
+  "20497": {
+    "tvdb_epoffset": 0
+  },
+  "20498": {
+    "tvdb_epoffset": 0
+  },
+  "20499": {
+    "tvdb_epoffset": 0
+  },
+  "20500": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65252,
+    "anilist_id": 218740
+  },
+  "20501": {
+    "tvdb_epoffset": 0,
+    "mal_id": 63762
+  },
+  "20502": {
+    "tvdb_epoffset": 0
+  },
+  "20503": {
+    "tvdb_epoffset": 0
+  },
+  "20504": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65259,
+    "anilist_id": 218835
+  },
+  "20505": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65274,
+    "anilist_id": 218956
+  },
+  "20506": {
+    "tvdb_epoffset": 0
+  },
+  "20507": {
+    "tvdb_epoffset": 0
+  },
+  "20508": {
+    "tvdb_epoffset": 0
+  },
+  "20509": {
+    "tvdb_epoffset": 0
+  },
+  "20510": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65288,
+    "anilist_id": 219189
+  },
+  "20511": {
+    "tvdb_epoffset": 0
+  },
+  "20512": {
+    "tvdb_epoffset": 0
+  },
+  "20513": {
+    "tvdb_epoffset": 0
+  },
+  "20514": {
+    "tvdb_epoffset": 0,
+    "anilist_id": 218679
+  },
+  "20515": {
+    "tvdb_epoffset": 0
+  },
+  "20516": {
+    "tvdb_epoffset": 0
+  },
+  "20517": {
+    "tvdb_epoffset": 0
+  },
+  "20518": {
+    "tvdb_epoffset": 0
+  },
+  "20519": {
+    "tvdb_epoffset": 0,
+    "mal_id": 42323,
+    "anilist_id": 121114
+  },
+  "20520": {
+    "tvdb_epoffset": 0,
+    "mal_id": 43702
+  },
+  "20521": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65323,
+    "anilist_id": 219548
+  },
+  "20522": {
+    "tvdb_epoffset": 0,
+    "anilist_id": 121115
+  },
+  "20523": {
+    "tvdb_epoffset": 0,
+    "mal_id": 16814,
+    "anilist_id": 16814
+  },
+  "20524": {
+    "tvdb_epoffset": 0,
+    "mal_id": 14529,
+    "anilist_id": 14529
+  },
+  "20525": {
+    "tvdb_epoffset": 0
+  },
+  "20526": {
+    "tvdb_epoffset": 0,
+    "mal_id": 42215
+  },
+  "20527": {
+    "tvdb_epoffset": 0,
+    "mal_id": 18269,
+    "anilist_id": 18269
+  },
+  "20528": {
+    "tvdb_epoffset": 0
+  },
+  "20529": {
+    "tvdb_epoffset": 0,
+    "mal_id": 60998,
+    "anilist_id": 186200
+  },
+  "20530": {
+    "tvdb_epoffset": 0
+  },
+  "20531": {
+    "tvdb_epoffset": 0
+  },
+  "20532": {
+    "tvdb_epoffset": 0,
+    "mal_id": 42286
+  },
+  "20533": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65335,
+    "anilist_id": 219679
+  },
+  "20534": {
+    "tvdb_epoffset": 0,
+    "mal_id": 64317,
+    "anilist_id": 212812
+  },
+  "20535": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65350,
+    "anilist_id": 219714
+  },
+  "20536": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65351
+  },
+  "20537": {
+    "tvdb_epoffset": 0
+  },
+  "20538": {
+    "tvdb_epoffset": 0,
+    "anilist_id": 186201
+  },
+  "20539": {
+    "tvdb_epoffset": 0
+  },
+  "20540": {
+    "tvdb_epoffset": 0
+  },
+  "20541": {
+    "tvdb_epoffset": 0
+  },
+  "20542": {
+    "tvdb_epoffset": 0
+  },
+  "20543": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65362,
+    "anilist_id": 219752
+  },
+  "20544": {
+    "tvdb_epoffset": 0
+  },
+  "20545": {
+    "tvdb_epoffset": 0
+  },
+  "20546": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65437,
+    "anilist_id": 219866
+  },
+  "20547": {
+    "tvdb_epoffset": 0
+  },
+  "20548": {
+    "tvdb_epoffset": 0
+  },
+  "20549": {
+    "tvdb_epoffset": 0
+  },
+  "20550": {
+    "tvdb_epoffset": 0
+  },
+  "20551": {
+    "tvdb_epoffset": 0
+  },
+  "20552": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65463,
+    "anilist_id": 219960
+  },
+  "20553": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65488,
+    "anilist_id": 220078
+  },
+  "20554": {
+    "tvdb_epoffset": 0
+  },
+  "20555": {
+    "tvdb_epoffset": 0
+  },
+  "20556": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65496,
+    "anilist_id": 220125
+  },
+  "20557": {
+    "tvdb_epoffset": 0,
+    "mal_id": 65495
+  },
+  "20558": {
+    "tvdb_epoffset": 0
+  },
+  "20559": {
+    "tvdb_epoffset": 0
+  },
+  "20560": {
+    "tvdb_epoffset": 0
+  },
+  "20561": {
+    "tvdb_epoffset": 0
+  },
+  "20562": {
+    "tvdb_epoffset": 0
+  },
+  "20563": {
+    "tvdb_epoffset": 0
+  },
+  "20564": {
+    "tvdb_epoffset": 0
+  },
+  "20565": {
+    "tvdb_epoffset": 0
+  },
+  "20566": {
+    "tvdb_epoffset": 0
+  },
+  "20567": {
+    "tvdb_epoffset": 0
+  },
+  "20568": {
+    "tvdb_epoffset": 0
+  },
+  "20569": {
+    "tvdb_epoffset": 0
+  },
+  "20570": {
+    "tvdb_epoffset": 0
+  },
+  "20571": {
+    "tvdb_epoffset": 0
+  },
+  "20572": {
+    "tvdb_epoffset": 0
+  },
+  "20573": {
+    "tvdb_epoffset": 0
+  },
+  "20574": {
+    "tvdb_epoffset": 0
+  },
+  "20575": {
+    "tvdb_epoffset": 0
+  },
+  "20576": {
     "tvdb_epoffset": 0
   }
 }
