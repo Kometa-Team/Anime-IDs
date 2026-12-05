@@ -95190,6 +95190,8 @@
     "anilist_id": 217330
   },
   "20417": {
+    "tvdb_id": 461714,
+    "tvdb_season": 2,
     "tvdb_epoffset": 0,
     "mal_id": 65071,
     "anilist_id": 217329
@@ -95437,6 +95439,8 @@
     "tvdb_epoffset": 0
   },
   "20480": {
+    "tvdb_id": 483938,
+    "tvdb_season": 1,
     "tvdb_epoffset": 0,
     "mal_id": 65205,
     "anilist_id": 218439
@@ -95484,6 +95488,8 @@
     "tvdb_epoffset": 0
   },
   "20495": {
+    "tvdb_id": 484002,
+    "tvdb_season": 1,
     "tvdb_epoffset": 0,
     "anilist_id": 218530
   },
@@ -95555,6 +95561,8 @@
     "anilist_id": 218679
   },
   "20515": {
+    "tvdb_id": 484794,
+    "tvdb_season": 1,
     "tvdb_epoffset": 0
   },
   "20516": {
@@ -95749,6 +95757,8 @@
     "tvdb_epoffset": 0
   },
   "20568": {
+    "tvdb_id": 485696,
+    "tvdb_season": 1,
     "tvdb_epoffset": 0
   },
   "20569": {
