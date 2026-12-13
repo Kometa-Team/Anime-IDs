@@ -38805,7 +38805,8 @@
     "anilist_id": 19307
   },
   "8500": {
-    "tvdb_epoffset": 0
+    "tvdb_epoffset": 0,
+    "mal_id": 65549
   },
   "8501": {
     "tvdb_id": 72454,
@@ -95176,7 +95177,8 @@
   },
   "20414": {
     "tvdb_epoffset": 0,
-    "mal_id": 64913
+    "mal_id": 64913,
+    "anilist_id": 217126
   },
   "20415": {
     "tvdb_epoffset": 0,
@@ -95204,7 +95206,9 @@
     "tvdb_epoffset": 0
   },
   "20420": {
-    "tvdb_epoffset": 0
+    "tvdb_epoffset": 0,
+    "mal_id": 65076,
+    "anilist_id": 217427
   },
   "20421": {
     "tvdb_epoffset": 0,
@@ -95389,7 +95393,9 @@
     "tvdb_epoffset": 0
   },
   "20465": {
-    "tvdb_epoffset": 0
+    "tvdb_epoffset": 0,
+    "mal_id": 65007,
+    "anilist_id": 217577
   },
   "20466": {
     "tvdb_epoffset": 0,
