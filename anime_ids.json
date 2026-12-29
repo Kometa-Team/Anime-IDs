@@ -95579,6 +95579,8 @@
     "mal_id": 43702
   },
   "20521": {
+    "tvdb_id": 484832,
+    "tvdb_season": 1,
     "tvdb_epoffset": 0,
     "mal_id": 65323,
     "anilist_id": 219548
@@ -95895,6 +95897,8 @@
     "tvdb_epoffset": 0
   },
   "20618": {
+    "tvdb_id": 486528,
+    "tvdb_season": 1,
     "tvdb_epoffset": 0
   },
   "20619": {
